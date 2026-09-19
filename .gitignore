@@ -219,3 +219,4 @@ __marimo__/
 data/
 .venv/
 .ipynb_checkpoints/
+anaconda_projects/
