@@ -12,6 +12,7 @@ def clean_attempts(df):
 
     df = df.drop_duplicates(subset="attempt_id")
     df.loc[df["time_sec"].isin([-5, 0, 86400, 99999]), "time_sec"] = pd.NA
+
     return df
 
 def norm_city(x):
